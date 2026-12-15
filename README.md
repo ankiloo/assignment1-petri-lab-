@@ -16,7 +16,11 @@ java -cp out PetriTests
 - Main output: `docs/screenshots/main.png`
 - All tests passing: `docs/screenshots/tests.png`
 
-![Main output](docs/screenshots/main.png)
+![Main output 1](docs/screenshots/main1.png)
+![Main output 2](docs/screenshots/main2.png)
+![Main output 3](docs/screenshots/main3.png)
+![Main output 1](docs/screenshots/main4.png)
+![Main output 2](docs/screenshots/main5.png)
 ![Tests](docs/screenshots/tests.png)
 
 Class diagram: `docs/classes.png`
