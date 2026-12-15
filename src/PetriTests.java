@@ -7,7 +7,7 @@ public class PetriTests {
     }
 
     public static void main(String[] args) {
-        // ---- normal cases ----
+        
         Microbe bob = new Microbe("Bob", "E.coli", 90, 1.0);
         Microbe girl = bob.divide();
         check("normal: parent keeps half energy", bob.getEnergy() == 45);
@@ -21,7 +21,7 @@ public class PetriTests {
         check("normal: add() works and count grows", d.add(new Microbe("x", "y")) && d.getCount() == 1);
         check("normal: eat adds energy", m1.eat(10) && m1.getEnergy() == 57);
 
-        // ---- boundary cases ----
+        
         check("boundary: energy 0 is valid", new Microbe("a", "b", 0, 1.0).getEnergy() == 0);
         check("boundary: energy 100 is valid", new Microbe("a", "b", 100, 1.0).getEnergy() == 100);
         check("boundary: size 0.5 and 10.0 valid",
@@ -38,7 +38,7 @@ public class PetriTests {
         full.add(new Microbe("a", "b"));
         check("boundary: full dish rejects add", !full.add(new Microbe("c", "d")));
 
-        // ---- invalid cases ----
+        
         Microbe bad = new Microbe("  ", null, 500, -3);
         check("invalid: blank name becomes microbe", bad.getName().equals("microbe"));
         check("invalid: null species becomes unknown", bad.getSpecies().equals("unknown"));
@@ -51,7 +51,7 @@ public class PetriTests {
         check("invalid: capacity 500 becomes 10", new PetriDish("", 500).getCapacity() == 10);
         check("invalid: blank label becomes dish", new PetriDish("   ", 5).getLabel().equals("dish"));
 
-        // ---- dish behaviour ----
+    
         PetriDish t = new PetriDish("T", 10);
         t.add(new Microbe("a", "s", 90, 1.0));
         t.add(new Microbe("b", "s", 1, 1.0));
