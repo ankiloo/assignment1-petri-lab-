@@ -7,11 +7,11 @@ public class Main {
         dish.add(invalid);
 
         dish.add(new Microbe("Meruyert", "E.coli", 70, 1.0));
-        dish.add(new Microbe("Bob", "E.coli", 90, 1.0));
-        dish.add(new Microbe("Alice", "Yeast", 60, 2.0));
-        dish.add(new Microbe("Tiny", "Yeast", 30, 0.5));
-        dish.add(new Microbe("Giant", "Yeast", 20, 5.0));
-        dish.add(new Microbe("Rex", "Bacillus", 85, 1.5));
+        dish.add(new Microbe("Truck", "E.coli", 90, 1.0));
+        dish.add(new Microbe("Yerke", "Yeast", 60, 2.0));
+        dish.add(new Microbe("Medina", "Yeast", 30, 0.5));
+        dish.add(new Microbe("Bizhan", "Yeast", 20, 5.0));
+        dish.add(new Microbe("Oust", "Bacillus", 85, 1.5));
 
         dish.printReport();
 
